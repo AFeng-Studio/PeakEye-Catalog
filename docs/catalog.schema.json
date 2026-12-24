@@ -1,0 +1,100 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://afeng-studio.github.io/PeakEye-Catalog/catalog.schema.json",
+  "title": "PeakEye 商城静态目录（GitHub Pages）",
+  "description": "App 启动预取 / 手动刷新读取的静态商品目录。只放公开的联盟推广链接与官方素材地址；禁止任何密钥字段。",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "updatedAt", "items"],
+  "properties": {
+    "schemaVersion": {
+      "const": 1,
+      "description": "目录结构版本，当前固定为 1；更高版本 App 视为整份不合法。"
+    },
+    "updatedAt": {
+      "type": "string",
+      "format": "date-time",
+      "description": "目录更新时间（ISO-8601，带时区），例如 2026-12-24T00:00:00Z。"
+    },
+    "items": {
+      "type": "array",
+      "description": "初始可为空数组；没有真实联盟推广链接时不得填入示例/占位链接。",
+      "items": { "$ref": "#/$defs/item" }
+    }
+  },
+  "$defs": {
+    "item": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": [
+        "id",
+        "title",
+        "image_url",
+        "price_text",
+        "merchant",
+        "url",
+        "enabled",
+        "sort"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^[^\\s]+$",
+          "description": "必填，唯一，不含空白字符。"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "description": "必填，商品标题，不虚假夸大。"
+        },
+        "description": {
+          "type": "string",
+          "description": "可选，场景说明。"
+        },
+        "category": {
+          "type": "string",
+          "description": "可选，分类标签，如 支架 / 补光灯 / 麦克风。"
+        },
+        "image_url": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^https://",
+          "format": "uri",
+          "description": "必填，https，必须是该商品在联盟后台提供的官方素材地址；禁止 base64 内嵌。"
+        },
+        "price_text": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "以平台页面为准",
+          "description": "必填，价格提示，必须含“以平台页面为准”。"
+        },
+        "merchant": {
+          "type": "string",
+          "enum": ["taobao", "jd", "pdd"],
+          "description": "必填，联盟平台。"
+        },
+        "url": {
+          "type": "string",
+          "minLength": 1,
+          "pattern": "^https://",
+          "format": "uri",
+          "description": "必填，项目所有者从联盟后台手工生成的原始推广链接（含 PID/rid）；不得编造/改写/追加参数。"
+        },
+        "enabled": {
+          "type": "boolean",
+          "description": "必填，只有 true 的商品会展示。"
+        },
+        "sort": {
+          "type": "number",
+          "description": "必填，排序值，越小越靠前。"
+        },
+        "updated_at": {
+          "type": "string",
+          "format": "date-time",
+          "description": "可选，该条目的更新时间（ISO-8601）。"
+        }
+      }
+    }
+  }
+}
