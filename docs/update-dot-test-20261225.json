@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T10:10:00Z",
-  "versionCode": 265,
-  "versionName": "3.32.9",
+  "updatedAt": "2026-12-25T10:15:00Z",
+  "versionCode": 266,
+  "versionName": "3.32.10",
   "minSupportedCode": 0,
   "notes": "仅用于 2026-12-25 设置齿轮「有新版本」小红点的真机验收；不是真实发布版本。",
   "apkUrl": "https://github.com/AFeng-Studio/PeakEye-Release/releases/download/v3.38.1/PeakEye-v3.32.5.apk",
