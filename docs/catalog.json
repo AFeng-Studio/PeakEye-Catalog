@@ -1,5 +1,19 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-24T01:00:00Z",
-  "items": []
+  "updatedAt": "2026-12-25T10:33:50Z",
+  "items": [
+    {
+      "id": "phone-stand-01",
+      "title": "【2026新款】手机支架适用于旗舰顶配升级",
+      "description": "历史热推 · 航空合金 · 无极旋转 · 折叠便携",
+      "category": "手机支架",
+      "image_url": "https://afeng-studio.github.io/PeakEye-Catalog/images/phone-stand-01.jpg",
+      "price_text": "券后到手约 ¥7.90（券面额 7 元），以平台页面为准",
+      "merchant": "taobao",
+      "url": "https://uland.taobao.com/coupon/edetail?e=FQH42lbxVZmlhHvvyUNXZfh8CuWt5YH5OVuOuRD5gLJMmdsrkidbOWBzzpT26idJ2bYVgvgs5zWwQbrWdONroW2NkeBtRoE4vwmJGgERgsQIUhjFfQBY%2Fa2mTLyuSXsqTtSHZjjP7VIR9msLEk0PStVqM6BWlz38qRlCLsmR9KBD1ALJmUcoX446JfYFzU11tT4eVUDJ9YgsbXw8BdKj8kusypFBztD5NUoADYa0bUgyYnKFr6lvofJL2URlHwZKsnilTThOr2ByzKoIg5lLPUPpMzUza%2FkbLG18PAXSo%2FIvDuE47E4wj3B%2FC2wxfuZxJhqUDIE%2FLu6HydbeVwntwtqGLCx07CDsAhq7rbWA7zY%3D&traceId=2150400c17981944944284197e1023&union_lens=lensId%3APUB%401798194126%400b5cebd6_0d40_1a2acb8e022_8202%400241HY5VDIzBzujghGk5NHhh%40eyJmbG9vcklkIjo4MDY3NCwiic3BtQiiI6Il9wb3J0YWxfdjJfcGFnZXNfcHJvbW9fZ29vZHNfaW5kZXhfaHRtIiiwiic3JjRmxvb3JJZCI6IjgwNjc0In0ie%3BtkScm%3Asearch_fuzzy_selectionPlaza_site_4358_0_0_0_2_179819412698811139960144%3Bscm%3A1007.30148.329090.pub_search-item_9c06e361-a330-485c-bb91-6bfa1c1b62d6_",
+      "enabled": true,
+      "sort": 1,
+      "updated_at": "2026-12-25T10:33:50Z"
+    }
+  ]
 }
