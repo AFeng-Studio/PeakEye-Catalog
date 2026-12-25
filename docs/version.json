@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-25T01:20:00Z",
+  "versionCode": 261,
+  "versionName": "3.32.5",
+  "minSupportedCode": 0,
+  "notes": "设置里的版本号位置显示新版本下载提示；点击后自动下载并覆盖更新。",
+  "apkUrl": "https://github.com/AFeng-Studio/PeakEye-Release/releases/download/v3.38.1/PeakEye-v3.32.5.apk",
+  "sha256": "498abf691deca34f15593b4dc5c5efda0663c9ab3150b09e6afe2d37ddd4e323",
+  "storeUrl": "https://github.com/AFeng-Studio/PeakEye-Release/releases/latest",
+  "pc": {
+    "version": "3.38.1",
+    "downloadUrl": "https://github.com/AFeng-Studio/PeakEye-Release/releases/download/v3.38.1/PeakEye-Setup-3.38.1.exe",
+    "sha256": "7081f1bf6476e40acc5123c2318f443dce55faf2224967be0fff6e2cc3176772",
+    "notes": "设置里的版本号位置显示新版本下载提示；点击后自动下载并静默覆盖安装。",
+    "pageUrl": "https://github.com/AFeng-Studio/PeakEye-Release/releases/latest"
+  }
+}
