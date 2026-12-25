@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T10:39:11Z",
+  "updatedAt": "2026-12-25T11:50:22Z",
   "items": [
     {
       "id": "phone-stand-01",
@@ -14,6 +14,19 @@
       "enabled": true,
       "sort": 1,
       "updated_at": "2026-12-25T10:39:11Z"
+    },
+    {
+      "id": "phone-stand-3cam-01",
+      "title": "金属三机位手机直播支架",
+      "description": "多机位直播 · 短视频拍摄",
+      "category": "手机支架",
+      "image_url": "https://afeng-studio.github.io/PeakEye-Catalog/images/phone-stand-3cam-01.jpg",
+      "price_text": "¥63.30，以平台页面为准",
+      "merchant": "taobao",
+      "url": "https://s.click.taobao.com/t?e=m%3D2%26s%3DMRh2Q5RKaOJw4vFB6t2Z2ueEDrYVVa64g3vZOarmkFi53hKxp7mNFrV42TnPCm2ttHH2aziMSaj0JlhLk0Jl4fXJ1xMB7xH3KCL%2BfDmclx19yRuywPSjqrpUek7phKDhjRaZoMVTZuTWqunGLAygI3FzUC1tkZVLeWZIA3U%2By95D8asS%2BguXIwtkyqhBb5%2B4HoaaUnJGJVM4KvGC3w%2B5PFD0v9Fmh7l93fWS6n0bmQYML3L64iewvXCDbJ3eOUHL1AkXS8KAK%2BFz4iP6bdjotLTO8hVXH49zb%2FnUHMQd619H8yE24XM0HL0vEP7bOU5EOYQwrhPE0iw%3D&union_lens=lensId%3APUB%401798199175%40212c0ca3_0e6e_1a2ad05e9f9_b505%4003kBxE7oHqyfOMvAkLcuEi%40eyJmbG9vcklkIjo4NTQ2Nywiic3BtQiiI6Il9wb3J0YWxfdjJfcGFnZXNfcHJvbW9fZ29vZHNfZGV0YWlsX2h0bSIsInNyY0Zsb29ySWQiiOiiI4MDY3NCJ9%3BtkScm%3AselectionPlaza_site_4358_0_0_0_18_179819917575311139960144%3Bscm%3A1007.30148.329090.pub_search-item_6cac1b90-ec74-4a51-86ed-8975b869ed40_",
+      "enabled": true,
+      "sort": 2,
+      "updated_at": "2026-12-25T11:50:22Z"
     }
   ]
 }
