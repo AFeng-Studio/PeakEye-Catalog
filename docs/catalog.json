@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-25T11:50:22Z",
+  "updatedAt": "2026-12-28T03:51:52Z",
   "items": [
     {
       "id": "phone-stand-01",
@@ -27,6 +27,97 @@
       "enabled": true,
       "sort": 2,
       "updated_at": "2026-12-25T11:50:22Z"
+    },
+    {
+      "id": "fill-light-coofun-01",
+      "title": "迷你便携自拍补光灯",
+      "description": "RGB · 口袋大小 · 可夹手机",
+      "category": "补光灯",
+      "image_url": "https://img.alicdn.com/bao/uploaded/i1/2453000948/O1CN01iHeI001IsEZkHwoPD_!!4611686018427384564-0-item_pic.jpg",
+      "price_text": "预估到手 ¥21.97，以平台页面为准",
+      "merchant": "taobao",
+      "url": "https://uland.taobao.com/coupon/edetail?e=UdGwufvOsy4NfLV8niU3R5TgU2jJNKOfc4SfXBF8mZq25bZv5UIu%2FPhUO6yDRxq%2FfzOYHN6XZyaZrukTsPrcvvc0h%2F1otxLvfC5AydcFoe3abAJjl9LutY%2F%2BLHbR2frCCeoiZCy45od%2Fth%2ByVgq%2F4TVKAA2GtG1IMmJyha%2Bpb6HyS9lEZR8GSrJ4pU04Tq9gcsyqCIOZSz0U3jyFlzv9VKuwoUBASUFWKHsXha2xX95lyg5c3TIYjzYKtFPHO%2Btuq6JmR1XOCPm5ydwAC3myF1Vusqqnhify&app_pvid=59590_33.7.83.62_1443_1798429772905&ptl=floorId:80309;app_pvid:59590_33.7.83.62_1443_1798429772905;tpp_pvid:851a5b58-1f69-483b-823b-ab83b7f48bc2&union_lens=lensId%3AMAPI%401798429773%402107533e_205e_1a2bac48cd8_3c9e%4001%40eyJmbG9vcklkIjo4MDMwOX0ie",
+      "enabled": true,
+      "sort": 3,
+      "updated_at": "2026-12-28T03:51:52Z"
+    },
+    {
+      "id": "desk-stand-shuyun-01",
+      "title": "金属桌面手机支架",
+      "description": "金属底座 · 360°旋转",
+      "category": "桌面支架",
+      "image_url": "https://img.alicdn.com/bao/uploaded/i1/2221369580660/O1CN01G4Ra301GkKW1ag5BT_!!4611686018427386996-0-item_pic.jpg",
+      "price_text": "预估到手 ¥24.98，以平台页面为准",
+      "merchant": "taobao",
+      "url": "https://uland.taobao.com/coupon/edetail?e=UhbX%2Fxel02oNfLV8niU3R5TgU2jJNKOfc4SfXBF8mZrYUjAfUNWH2t8fN8%2FO7hzXl1%2FMMABS2Y%2By%2Bthcp1X8IlJyT752cVAHimgc66lfmM%2FabAJjl9LutXsK1eK%2BmoM1CHtxMH%2BEdmZR9x1uTHSiJCvuKgh1WCTfWviGfds%2BR9HWBzNPwJGyie8OzkLq3LvW7oEM1sQ1FDk76RFUKTRm1zc5sbieMrarIzwesDvhKsm9wz07lXBjYRQnBOCMrBwu5afxO3deUONd9zJWSyjET6MbAbn9SbRLonv6QcvcARY%3D&app_pvid=59590_33.63.26.176_43864_1798429774193&ptl=floorId:80309;app_pvid:59590_33.63.26.176_43864_1798429774193;tpp_pvid:92060c33-a274-4398-81b6-793653d66b09&union_lens=lensId%3AMAPI%401798429774%40213f1ab0_1499_1a2bac491c1_ad16%4001%40eyJmbG9vcklkIjo4MDMwOX0ie",
+      "enabled": true,
+      "sort": 4,
+      "updated_at": "2026-12-28T03:51:52Z"
+    },
+    {
+      "id": "overhead-stand-hooys-01",
+      "title": "桌面俯拍手机支架",
+      "description": "横杆可升降 · 直播拍摄",
+      "category": "俯拍支架",
+      "image_url": "https://img.alicdn.com/bao/uploaded/i3/2106885820/O1CN01uy0mLRWGiVB1chua_!!4611686018427381436-0-item_pic.jpg",
+      "price_text": "预估到手 ¥26.8，以平台页面为准",
+      "merchant": "taobao",
+      "url": "https://uland.taobao.com/coupon/edetail?e=yQigHZCU8i8NfLV8niU3R5TgU2jJNKOfc4SfXBF8mZr4kbH5NxEVMEqnZd0s8YJCWYY3puIYhpDnFyJLXdlrhWOQqXnwsBE8PukoAuPsQyPabAJjl9LutY%2F%2BLHbR2frCDHgCA1YbyTBH7fwB3F00VR9dUnZP5vCidBKbreFLLZWjLbPMIusXLeg1qOVQYWsrc6NtnQ%2FzeeDEVyv%2ByJNxOpfIDv4df0h9uhxVSwyh3ZCytIDQLr0bmXHmnhwx7dbUKx2R8Z0mZpqIWqMsOMORj344d%2BzmctAY&app_pvid=59590_33.61.90.55_45074_1798429786315&ptl=floorId:80309;app_pvid:59590_33.61.90.55_45074_1798429786315;tpp_pvid:45c3484f-46bf-435a-a8d0-577ecbf81504&union_lens=lensId%3AMAPI%401798429786%40213d5a37_14ed_1a2bac4c146_610e%4001%40eyJmbG9vcklkIjo4MDMwOX0ie",
+      "enabled": true,
+      "sort": 5,
+      "updated_at": "2026-12-28T03:51:52Z"
+    },
+    {
+      "id": "live-tripod-kemi-01",
+      "title": "多功能落地直播支架",
+      "description": "三脚架 · 360°旋转 · 带补光灯",
+      "category": "直播支架",
+      "image_url": "https://img.alicdn.com/bao/uploaded/i2/2214109187880/O1CN01KHhiW528566xCQ8EJ_!!4611686018427383592-0-item_pic.jpg",
+      "price_text": "预估到手 ¥52.1，以平台页面为准",
+      "merchant": "taobao",
+      "url": "https://uland.taobao.com/coupon/edetail?e=ODOoqaZlTHMNfLV8niU3R5TgU2jJNKOfc4SfXBF8mZp5AV5nfbSvomXa6Oqw%2FAHUXXLPx034Rw%2BW12vkW6%2Bz0Oy48h6ZJy5NgP54lJxrro%2B4bVlo0QJT9GsLw6HqmIR9B%2FASs%2BK4myFSfJzkQ8pn8A36hBQToU3MQIkb1Nctdnfb8z6ymtCVj02SqPBCrt86X5KELRF%2FkpZORM4nmj44TG%2BcglRgZ7YhAJvI2DEoCxLWXP5kvcZrwckAU3oa0Jl5zk2WOgm%2FUUFwd6Z1QkLXamUFFgz3RBVH&app_pvid=59590_33.61.87.185_10441_1798429771668&ptl=floorId:80309;app_pvid:59590_33.61.87.185_10441_1798429771668;tpp_pvid:80f9c0da-ab4e-4ffd-993e-ca9b168d3595&union_lens=lensId%3AMAPI%401798429771%40213d57b9_146d_1a2bac487e4_2c04%4001%40eyJmbG9vcklkIjo4MDMwOX0ie",
+      "enabled": true,
+      "sort": 6,
+      "updated_at": "2026-12-28T03:51:52Z"
+    },
+    {
+      "id": "cooler-pisen-01",
+      "title": "品胜磁吸手机散热器",
+      "description": "半导体制冷 · 磁吸背夹",
+      "category": "散热器",
+      "image_url": "https://img.alicdn.com/bao/uploaded/i1/467098491/O1CN01Y87wK22Caw8bKQHo9_!!4611686018427386747-0-item_pic.jpg",
+      "price_text": "预估到手 ¥58.65，以平台页面为准",
+      "merchant": "taobao",
+      "url": "https://uland.taobao.com/coupon/edetail?e=OLCxWb6wKAoNfLV8niU3R5TgU2jJNKOfc4SfXBF8mZopU%2Fr34iXPIY0hH8psxtEkJCOa%2BW9k4zNlG7vazZzQ4xXlct19uCHZCWCPiIDprkvLkU4k%2FaBIVdBUTiVYmiMpPnIwSP07onqmAjZJC6lMADVKAA2GtG1IMmJyha%2Bpb6HyS9lEZR8GSrJ4pU04Tq9gcsyqCIOZSz0U3jyFlzv9VKuwoUBASUFWzT65cZ0%2BkFg0DV2oc9xsAgVb0q%2BUjdx503Ma6lIDVhu5ydwAC3myF1Vusqqnhify&app_pvid=59590_33.63.110.47_86176_1798429785128&ptl=floorId:80309;app_pvid:59590_33.63.110.47_86176_1798429785128;tpp_pvid:a830abf9-15ba-4380-92c9-19a946b78450&union_lens=lensId%3AMAPI%401798429785%40213f6e2f_14cb_1a2bac4bc87_3b05%4001%40eyJmbG9vcklkIjo4MDMwOX0ie",
+      "enabled": true,
+      "sort": 7,
+      "updated_at": "2026-12-28T03:51:52Z"
+    },
+    {
+      "id": "fill-light-amaran-01",
+      "title": "爱图仕 amaran Go 补光灯",
+      "description": "手机磁吸 · 自拍补光",
+      "category": "补光灯",
+      "image_url": "https://img.alicdn.com/bao/uploaded/i1/829229437/O1CN01PtJE4u2JaCi3KJwyt_!!4611686018427382141-0-item_pic.jpg",
+      "price_text": "预估到手 ¥99，以平台页面为准",
+      "merchant": "taobao",
+      "url": "https://uland.taobao.com/coupon/edetail?e=MmQRG0wY6kcNfLV8niU3R5TgU2jJNKOfc4SfXBF8mZo30C6Zf4ih%2BKgcO7dxDX4OeyA29NpDDn69kSO27%2FT%2Fb86zF0j%2BlAAix5DsjrSO2fjLkU4k%2FaBIVcmCiW6CLGipuRx5mFVs8amjsETc4B4u2Dyy%2BzcaoXUSXYPWu74s6hZngQxHy3wvnTc6BvkWpXvY6Cac47Sf%2FOojD9wB6abkngj5idpOs4i%2FrW%2FLiwzDhUElPZq08wQG8DomxxTJUpybKikktYo9mRmqe%2BSu%2F8jq%2BCUzVkkdwsIm&app_pvid=59590_33.7.83.62_1443_1798429772905&ptl=floorId:80309;app_pvid:59590_33.7.83.62_1443_1798429772905;tpp_pvid:851a5b58-1f69-483b-823b-ab83b7f48bc2&union_lens=lensId%3AMAPI%401798429773%402107533e_205e_1a2bac48cd9_3ca9%4001%40eyJmbG9vcklkIjo4MDMwOX0ie",
+      "enabled": true,
+      "sort": 8,
+      "updated_at": "2026-12-28T03:51:52Z"
+    },
+    {
+      "id": "wireless-mic-shisuo-01",
+      "title": "施索无线领夹麦克风",
+      "description": "一拖二 · 直播降噪收音",
+      "category": "麦克风",
+      "image_url": "https://img.alicdn.com/bao/uploaded/i4/2216597787417/O1CN016fobsG2FbRF1chua_!!4611686018427384601-0-item_pic.jpg",
+      "price_text": "预估到手 ¥118，以平台页面为准",
+      "merchant": "taobao",
+      "url": "https://uland.taobao.com/coupon/edetail?e=eEcdyTF2awMNfLV8niU3R5TgU2jJNKOfc4SfXBF8mZr9IpoYC%2FypYaGIyybez%2B%2BeXgoDFh2dTYtukbA3P1QM3%2BkYSMf6B9Pl4lBR0HDBKADLkU4k%2FaBIVWVfKa%2BhVnNDmEGHaBftNH2VnCIZ37gtfpjB6TX2HR3Qt%2FonTP7HkE9d8KX0puazjEG6HSk8yZdPBuPOJf4guFQ7gvXASc%2BtctHQLhf5WC%2BiBEoaIN4Ose4u3ksXFDS1DhHktUcXLz8FG8n5qBIyNkwnuujHlN%2Fbzn44d%2BzmctAY&app_pvid=59590_33.63.26.132_43633_1798429783928&ptl=floorId:80309;app_pvid:59590_33.63.26.132_43633_1798429783928;tpp_pvid:aea77b20-74df-4912-8d70-579de7e4b70a&union_lens=lensId%3AMAPI%401798429784%40213f1a84_15f7_1a2bac4b7de_5132%4001%40eyJmbG9vcklkIjo4MDMwOX0ie",
+      "enabled": true,
+      "sort": 9,
+      "updated_at": "2026-12-28T03:51:52Z"
     }
   ]
 }
