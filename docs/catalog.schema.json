@@ -66,8 +66,8 @@
         "price_text": {
           "type": "string",
           "minLength": 1,
-          "pattern": "以平台页面为准",
-          "description": "必填，价格提示，必须含“以平台页面为准”。"
+          "pattern": "^预估到手 ¥[0-9]+(?:\\.[0-9]+)?$",
+          "description": "必填，统一为「预估到手 ¥X」；不带“以平台页面为准”。"
         },
         "merchant": {
           "type": "string",

@@ -13,7 +13,7 @@
   - url / image_url 为 https，且结构合法（无 userinfo、非 443 端口、非 IP、无空白/控制字符）；
   - url 的 host 在 allowed_link_domains 白名单内（域名及其子域名）；
   - url 不含占位符（REPLACE_WITH / YOUR_PID / ${ / < 等）；
-  - price_text 含“以平台页面为准”；updatedAt / updated_at 为带时区的 ISO-8601 时间；
+  - price_text 统一为「预估到手 ¥X」；updatedAt / updated_at 为带时区的 ISO-8601 时间；
   - 每个 category 3–4 条商品（最少 3、最多 4；不设全目录总上限）；
   - 递归扫描疑似密钥字段（appSecret / privateKey / accessToken / password / secret / token ...）；
   - 顶层 schemaVersion 为 1。
@@ -219,8 +219,8 @@ def validate_file(catalog_path: Path, schema_path: Path, allowed: list[str]) -> 
             errors.append(f"{where}.title: 必填非空字符串")
 
         price = item.get("price_text")
-        if not isinstance(price, str) or "以平台页面为准" not in price:
-            errors.append(f"{where}.price_text: 必须包含“以平台页面为准”")
+        if not isinstance(price, str) or not re.fullmatch(r"预估到手 ¥[0-9]+(?:\.[0-9]+)?", price):
+            errors.append(f"{where}.price_text: 必须为“预估到手 ¥X”格式，不带“以平台页面为准”")
 
         if not isinstance(item.get("enabled"), bool):
             errors.append(f"{where}.enabled: 必须是布尔值 true/false")
