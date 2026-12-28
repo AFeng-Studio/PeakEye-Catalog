@@ -132,7 +132,8 @@ App 侧已删除旧的 `ads/` 包（`AdRouter`、Custom Tabs、`AdMetrics`、`De
 1. 把 `updatedAt` 改成当前 UTC 时间（例如 `2026-12-24T01:30:00Z`）；改动的那一条填 `updated_at`（可选）。
 2. 从联盟后台**逐条原样复制**推广链接 → `url`（或使用项目所有者授权的官方联盟 API 返回的 `publish_info.coupon_share_url` / `click_url`）；官方素材地址 → `image_url`；填标题/说明/分类/价格提示；
    `price_text` 写成“约 ¥49.90 起，以平台页面为准”这种包含免责短语的文本。
-3. `sort` 小的在前；最多展示 `max_items`（默认 20）条；`enabled:false` 只是隐藏（仍留在目录里也可以）。
+3. `sort` 小的在前；App 展示目录里全部 `enabled:true` 的商品，**不再有全目录总条数 `max_items` 截断**；
+   每个 `category` 最多 4 条（校验脚本硬校验）；`enabled:false` 只是隐藏。
 4. 运行校验：
 
    ```powershell
@@ -193,7 +194,6 @@ push/PR 只做 JSON 校验，**不抓取联盟链接**（避免平台风控）�
 | `cache_ttl_hours` | `24` | 缓存新鲜度（1..720） |
 | `background_poll` | `false` | **固定 false**（写 true 也会被忽略） |
 | `auto_open_mall` | `false` | **固定 false**（写 true 也会被忽略） |
-| `max_items` | `20` | 商城最多展示多少个已启用商品（1..100） |
 | `catalog_urls` | 上述三个 https 镜像 | 按顺序尝试；非 https/不合法的条目会被忽略 |
 | `allowed_link_domains` | 淘宝/天猫/京东/拼多多官方域名（见文件） | 命中规则：`host == 域名` 或 `host.endswith("." + 域名)`（含子域名） |
 

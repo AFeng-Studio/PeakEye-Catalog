@@ -14,6 +14,7 @@
   - url 的 host 在 allowed_link_domains 白名单内（域名及其子域名）；
   - url 不含占位符（REPLACE_WITH / YOUR_PID / ${ / < 等）；
   - price_text 含“以平台页面为准”；updatedAt / updated_at 为带时区的 ISO-8601 时间；
+  - 每个 category 最多 4 条商品（用户 2026-12-28：只需要限制每栏目的数量不超过 4；不设全目录总上限）；
   - 递归扫描疑似密钥字段（appSecret / privateKey / accessToken / password / secret / token ...）；
   - 顶层 schemaVersion 为 1。
 
@@ -241,6 +242,19 @@ def validate_file(catalog_path: Path, schema_path: Path, allowed: list[str]) -> 
         for opt in ("description", "category"):
             if opt in item and not isinstance(item.get(opt), str):
                 errors.append(f"{where}.{opt}: 出现时必须是字符串")
+
+    # 每个栏目最多 4 条（全目录不设总条数上限；分类上限才是选品的硬约束）。
+    category_counts: dict[str, int] = {}
+    for i, item in enumerate(items):
+        if not isinstance(item, dict):
+            continue
+        category = item.get("category")
+        if not isinstance(category, str) or not category.strip():
+            continue
+        category_counts[category] = category_counts.get(category, 0) + 1
+    for category, count in sorted(category_counts.items()):
+        if count > 4:
+            errors.append(f"category {category!r}: 有 {count} 条商品，超过每栏目最多 4 条的上限")
 
     return errors
 
