@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T04:28:44Z",
+  "updatedAt": "2026-12-28T04:34:52Z",
   "items": [
     {
       "id": "phone-stand-3cam-01",
@@ -300,6 +300,58 @@
       "enabled": true,
       "sort": 23,
       "updated_at": "2026-12-28T04:28:44Z"
+    },
+    {
+      "id": "storage-sandisk-usb-01",
+      "title": "闪迪双接口 U 盘",
+      "description": "Type-C 双接口 · 高速加密",
+      "category": "存储",
+      "image_url": "https://img.alicdn.com/bao/uploaded/i3/2340934754/O1CN01N5P7htxFKKK1chua_!!4611686018427384930-0-item_pic.jpg",
+      "price_text": "预估到手 ¥47.9，以平台页面为准",
+      "merchant": "taobao",
+      "url": "https://uland.taobao.com/coupon/edetail?e=tgIqK6i%2B3BsNfLV8niU3R5TgU2jJNKOfc4SfXBF8mZotTcwNU71KmCC20V1RvimkpaJMnhCcsyMm63cOod282PAFQiy%2BYzE1ylLzyKK7drzLkU4k%2FaBIVUq2VwlEtH9e5ssq%2F1fN70fHlOTf%2FFHcSTyy%2BzcaoXUSXYPWu74s6hZngQxHy3wvnTc6BvkWpXvY6Cac47Sf%2FOojD9wB6abkngj5idpOs4i%2FByiasbMZuprhQgWiElK3EqF8Pqr5AY4pVL2Z1FE4tzOuTmgRnC%2FRkkwNBUbTsArs&app_pvid=59590_33.61.90.139_44924_1798432459285&ptl=floorId:80309;app_pvid:59590_33.61.90.139_44924_1798432459285;tpp_pvid:661dda78-afdf-4f7a-beda-319e3379f77a&union_lens=lensId%3AMAPI%401798432459%40213d5a8b_14f4_1a2baed8b07_820c%4001%40eyJmbG9vcklkIjo4MDMwOX0ie",
+      "enabled": true,
+      "sort": 24,
+      "updated_at": "2026-12-28T04:34:52Z"
+    },
+    {
+      "id": "storage-kingston-usb-01",
+      "title": "金士顿金属 U 盘",
+      "description": "USB 3.2 · 五年质保",
+      "category": "存储",
+      "image_url": "https://img.alicdn.com/bao/uploaded/i3/704392951/O1CN01VPEG3V0HVOF1chua_!!4611686018427383543-0-item_pic.jpg",
+      "price_text": "预估到手 ¥49.9，以平台页面为准",
+      "merchant": "taobao",
+      "url": "https://uland.taobao.com/coupon/edetail?e=WYpm8Yy%2BgGINfLV8niU3R5TgU2jJNKOfc4SfXBF8mZqFNadQLAHAQGGFaEPe3aHIqdKJ7ebSjmshaxocmt85ub5HrQ3Q%2BCHwJQ0O11CCNRnLkU4k%2FaBIVSYJgsQG12t6j2aDeAdBpfjOH%2BQ5jDfQJlr4hn3bPkfR1gczT8CRsonvDs5C6ty71u6BDNbENRQ5O%2BkRVCk0Ztc3ObG4njK2qyM8HrA74SrJzQ1HHMQvRYuua%2Fhq9M6XA0zjR3V0yxgxojKiH9aD8S7kzSRmDmoY7A%3D%3D&app_pvid=59590_33.61.90.139_44924_1798432459285&ptl=floorId:80309;app_pvid:59590_33.61.90.139_44924_1798432459285;tpp_pvid:661dda78-afdf-4f7a-beda-319e3379f77a&union_lens=lensId%3AMAPI%401798432459%40213d5a8b_14f4_1a2baed8b07_820d%4001%40eyJmbG9vcklkIjo4MDMwOX0ie",
+      "enabled": true,
+      "sort": 25,
+      "updated_at": "2026-12-28T04:34:52Z"
+    },
+    {
+      "id": "storage-sandisk-e61-01",
+      "title": "闪迪 E61 三防移动固态硬盘",
+      "description": "IP65 三防 · 高速便携",
+      "category": "存储",
+      "image_url": "https://img.alicdn.com/bao/uploaded/i3/2340934754/O1CN01jDiId27gyjK1chua_!!4611686018427384930-0-item_pic.jpg",
+      "price_text": "预估到手 ¥829，以平台页面为准",
+      "merchant": "taobao",
+      "url": "https://uland.taobao.com/coupon/edetail?e=lp12xNExxp0NfLV8niU3R5TgU2jJNKOfc4SfXBF8mZr%2Bu1SHUWfKfqv6b%2BPGCYqKY6zNH%2BLNoKdaC6pQWqNK4gOfN9m5Qh%2Bkv30AjgcjIAfLkU4k%2FaBIVUq2VwlEtH9ebocjvBOJSjJOEvf%2BVUvbbzyy%2BzcaoXUSXYPWu74s6hZngQxHy3wvnTc6BvkWpXvY6Cac47Sf%2FOojD9wB6abkngj5idpOs4i%2F0gjnHeTLn%2BAceF2CYrkTz6F8Pqr5AY4pVL2Z1FE4tzOuTmgRnC%2FRkkwNBUbTsArs&app_pvid=59590_11.11.118.97_1431_1798432460595&ptl=floorId:80309;app_pvid:59590_11.11.118.97_1431_1798432460595;tpp_pvid:14ad194c-a6ac-462e-80a1-2c3cd60d47ee&union_lens=lensId%3AMAPI%401798432460%400b0b7661_1fe2_1a2baed907f_ba79%4001%40eyJmbG9vcklkIjo4MDMwOX0ie",
+      "enabled": true,
+      "sort": 26,
+      "updated_at": "2026-12-28T04:34:52Z"
+    },
+    {
+      "id": "storage-wd-portable-01",
+      "title": "西部数据 加密移动硬盘",
+      "description": "智能备份 · 轻薄便携",
+      "category": "存储",
+      "image_url": "https://img.alicdn.com/bao/uploaded/i3/2037117585/O1CN015FqlXA3RzkI1chua_!!4611686018427384465-0-item_pic.jpg",
+      "price_text": "预估到手 ¥779，以平台页面为准",
+      "merchant": "taobao",
+      "url": "https://uland.taobao.com/coupon/edetail?e=pXLu6Hyfpa8NfLV8niU3R5TgU2jJNKOfc4SfXBF8mZpSLCq%2BMUGrDPJzXDJ94e9ya8TW8%2BXxUiMpv4Bl%2BCc%2FII9rHfkpOKZ9kqfFZ7D279vLkU4k%2FaBIVWVfKa%2BhVnNDwxsepQYdPbsHnWCH2ZfvVA36hBQToU3MQIkb1Nctdnfb8z6ymtCVj02SqPBCrt86X5KELRF%2FkpZORM4nmj44TG%2BcglRgZ7YhedDdCafvJnskVYh5mqplwx2JQGPU1PNrMC%2BsY8ocLKyjGwG5%2FUm0S6J7%2BkHL3AEW&app_pvid=59590_33.61.90.139_44924_1798432462026&ptl=floorId:80309;app_pvid:59590_33.61.90.139_44924_1798432462026;tpp_pvid:ec866157-3c1f-44fb-8837-467a716201b7&union_lens=lensId%3AMAPI%401798432462%40213d5a8b_14f4_1a2baed95f5_84dd%4001%40eyJmbG9vcklkIjo4MDMwOX0ie",
+      "enabled": true,
+      "sort": 27,
+      "updated_at": "2026-12-28T04:34:52Z"
     }
   ]
 }
