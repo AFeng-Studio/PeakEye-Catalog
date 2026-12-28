@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T05:39:55Z",
+  "updatedAt": "2026-12-28T05:53:35Z",
   "items": [
     {
       "id": "stand-ugreen-01",
@@ -216,12 +216,12 @@
       "description": "36W大功率 · 半导体制冷",
       "category": "散热器",
       "image_url": "https://img.alicdn.com/bao/uploaded/i3/1677335387/O1CN01dMN1pe2N1jD1chua_!!4611686018427386715-0-item_pic.jpg",
-      "price_text": "预估到手 ¥160.55",
+      "price_text": "预估到手 ¥169",
       "merchant": "taobao",
       "url": "https://uland.taobao.com/coupon/edetail?e=vkQvpoWWl5YNfLV8niU3R5TgU2jJNKOfc4SfXBF8mZrEm6smg0ftMsanm0u5O3Rk7wT0J4uwpMtcAq%2FnMQVikBtbYe2LGEjh8%2FwE1kRJfiXLkU4k%2FaBIVWVfKa%2BhVnND%2BcctuWOk7BIxxtDYdprtLRoVe6VYghxMrHvo2hP0Kw9cyrv3zJDr1ge9L2bh5ZJA0Mzr3LM4%2Bl29xMStWiXGO4BHdJEeMm5wtxl6Um37OPICY4PH4CiXECbu7eBdFNmDfHGhcxNI7a2IuoLLWbGNOmUFFgz3RBVH&app_pvid=59590_33.4.118.31_45924_1798432067985&ptl=floorId:80309;app_pvid:59590_33.4.118.31_45924_1798432067985;tpp_pvid:650b57b9-2cd6-4051-b353-a42806c1a236&union_lens=lensId%3AMAPI%401798432068%402104761f_13c6_1a2bae792e4_cb65%4001%40eyJmbG9vcklkIjo4MDMwOX0ie",
       "enabled": true,
       "sort": 17,
-      "updated_at": "2026-12-28T05:33:47Z"
+      "updated_at": "2026-12-28T05:53:35Z"
     },
     {
       "id": "cooler-flydigi-b9x-01",
