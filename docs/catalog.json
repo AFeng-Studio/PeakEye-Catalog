@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T05:12:29Z",
+  "updatedAt": "2026-12-28T05:22:10Z",
   "items": [
     {
       "id": "phone-stand-3cam-01",
@@ -328,6 +328,19 @@
       "updated_at": "2026-12-28T04:34:52Z"
     },
     {
+      "id": "storage-hp-usb-01",
+      "title": "惠普金属防水 U 盘",
+      "description": "金属机身 · 200MB/s 高速",
+      "category": "U盘",
+      "image_url": "https://img.alicdn.com/bao/uploaded/i4/133668489/O1CN01FnPBEN2Ca1KIuXetN_!!4611686018427387529-0-item_pic.jpg",
+      "price_text": "预估到手 ¥34.9，以平台页面为准",
+      "merchant": "taobao",
+      "url": "https://uland.taobao.com/coupon/edetail?e=Q8z2XPTBeWMNfLV8niU3R5TgU2jJNKOfc4SfXBF8mZpLVvmM755D9rCsgX6f6oUNIdPQPwJQ9arYV8DcoQwTf10rMKQ65L%2BCVxugPoqAWn%2FabAJjl9LutXsK1eK%2BmoM15fk1zK4ctVFA0wOFyGAuwxys3sPrR9YQrHvo2hP0Kw9cyrv3zJDr1ge9L2bh5ZJA0Mzr3LM4%2Bl29xMStWiXGO4BHdJEeMm5wtxl6Um37OPJ%2F94mtTCHICXWdHSxnKvsdRbn0JzQKOciuTmgRnC%2FRkkwNBUbTsArs&app_pvid=59590_33.61.90.139_44924_1798432459285&ptl=floorId:80309;app_pvid:59590_33.61.90.139_44924_1798432459285;tpp_pvid:661dda78-afdf-4f7a-beda-319e3379f77a&union_lens=lensId%3AMAPI%401798432459%40213d5a8b_14f4_1a2baed8b07_820e%4001%40eyJmbG9vcklkIjo4MDMwOX0ie",
+      "enabled": true,
+      "sort": 26,
+      "updated_at": "2026-12-28T05:22:10Z"
+    },
+    {
       "id": "storage-sandisk-e61-01",
       "title": "闪迪 E61 三防移动固态硬盘",
       "description": "IP65 三防 · 高速便携",
@@ -337,7 +350,7 @@
       "merchant": "taobao",
       "url": "https://uland.taobao.com/coupon/edetail?e=lp12xNExxp0NfLV8niU3R5TgU2jJNKOfc4SfXBF8mZr%2Bu1SHUWfKfqv6b%2BPGCYqKY6zNH%2BLNoKdaC6pQWqNK4gOfN9m5Qh%2Bkv30AjgcjIAfLkU4k%2FaBIVUq2VwlEtH9ebocjvBOJSjJOEvf%2BVUvbbzyy%2BzcaoXUSXYPWu74s6hZngQxHy3wvnTc6BvkWpXvY6Cac47Sf%2FOojD9wB6abkngj5idpOs4i%2F0gjnHeTLn%2BAceF2CYrkTz6F8Pqr5AY4pVL2Z1FE4tzOuTmgRnC%2FRkkwNBUbTsArs&app_pvid=59590_11.11.118.97_1431_1798432460595&ptl=floorId:80309;app_pvid:59590_11.11.118.97_1431_1798432460595;tpp_pvid:14ad194c-a6ac-462e-80a1-2c3cd60d47ee&union_lens=lensId%3AMAPI%401798432460%400b0b7661_1fe2_1a2baed907f_ba79%4001%40eyJmbG9vcklkIjo4MDMwOX0ie",
       "enabled": true,
-      "sort": 26,
+      "sort": 27,
       "updated_at": "2026-12-28T04:34:52Z"
     },
     {
@@ -350,8 +363,21 @@
       "merchant": "taobao",
       "url": "https://uland.taobao.com/coupon/edetail?e=pXLu6Hyfpa8NfLV8niU3R5TgU2jJNKOfc4SfXBF8mZpSLCq%2BMUGrDPJzXDJ94e9ya8TW8%2BXxUiMpv4Bl%2BCc%2FII9rHfkpOKZ9kqfFZ7D279vLkU4k%2FaBIVWVfKa%2BhVnNDwxsepQYdPbsHnWCH2ZfvVA36hBQToU3MQIkb1Nctdnfb8z6ymtCVj02SqPBCrt86X5KELRF%2FkpZORM4nmj44TG%2BcglRgZ7YhedDdCafvJnskVYh5mqplwx2JQGPU1PNrMC%2BsY8ocLKyjGwG5%2FUm0S6J7%2BkHL3AEW&app_pvid=59590_33.61.90.139_44924_1798432462026&ptl=floorId:80309;app_pvid:59590_33.61.90.139_44924_1798432462026;tpp_pvid:ec866157-3c1f-44fb-8837-467a716201b7&union_lens=lensId%3AMAPI%401798432462%40213d5a8b_14f4_1a2baed95f5_84dd%4001%40eyJmbG9vcklkIjo4MDMwOX0ie",
       "enabled": true,
-      "sort": 27,
+      "sort": 28,
       "updated_at": "2026-12-28T04:34:52Z"
+    },
+    {
+      "id": "storage-kioxia-xd20-01",
+      "title": "铠侠 XD20 移动固态硬盘",
+      "description": "1050MB/s · 加密便携",
+      "category": "硬盘",
+      "image_url": "https://img.alicdn.com/bao/uploaded/i1/2207742609910/O1CN01wMH5qUa2aoI2vH2e_!!4611686018427382262-0-item_pic.jpg",
+      "price_text": "预估到手 ¥499，以平台页面为准",
+      "merchant": "taobao",
+      "url": "https://uland.taobao.com/coupon/edetail?e=ujky0xMQlUoNfLV8niU3R5TgU2jJNKOfc4SfXBF8mZpyhBHSn3LiOW7GJOe6vhtUWUPu3mIfI8qAdyqx%2FPn9TdQT3S%2FPe21Fbv%2Fo6Of%2BsYnabAJjl9LutXsK1eK%2BmoM1eGgFrFg7p1d3ZxjQ12lj52BwrqJgfTTnrHvo2hP0Kw9cyrv3zJDr1ge9L2bh5ZJA0Mzr3LM4%2Bl29xMStWiXGO4BHdJEeMm5wtxl6Um37OPLr%2Fh9FOkAQfcVM31RIpuJPB1PsS21pGO%2Fns%2FdAzzG5VAIau621gO82&app_pvid=59590_11.11.118.97_1431_1798432460595&ptl=floorId:80309;app_pvid:59590_11.11.118.97_1431_1798432460595;tpp_pvid:14ad194c-a6ac-462e-80a1-2c3cd60d47ee&union_lens=lensId%3AMAPI%401798432460%400b0b7661_1fe2_1a2baed9080_ba8f%4001%40eyJmbG9vcklkIjo4MDMwOX0ie",
+      "enabled": true,
+      "sort": 29,
+      "updated_at": "2026-12-28T05:22:10Z"
     }
   ]
 }
