@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-28T04:34:52Z",
+  "updatedAt": "2026-12-28T05:12:29Z",
   "items": [
     {
       "id": "phone-stand-3cam-01",
@@ -305,7 +305,7 @@
       "id": "storage-sandisk-usb-01",
       "title": "闪迪双接口 U 盘",
       "description": "Type-C 双接口 · 高速加密",
-      "category": "存储",
+      "category": "U盘",
       "image_url": "https://img.alicdn.com/bao/uploaded/i3/2340934754/O1CN01N5P7htxFKKK1chua_!!4611686018427384930-0-item_pic.jpg",
       "price_text": "预估到手 ¥47.9，以平台页面为准",
       "merchant": "taobao",
@@ -318,7 +318,7 @@
       "id": "storage-kingston-usb-01",
       "title": "金士顿金属 U 盘",
       "description": "USB 3.2 · 五年质保",
-      "category": "存储",
+      "category": "U盘",
       "image_url": "https://img.alicdn.com/bao/uploaded/i3/704392951/O1CN01VPEG3V0HVOF1chua_!!4611686018427383543-0-item_pic.jpg",
       "price_text": "预估到手 ¥49.9，以平台页面为准",
       "merchant": "taobao",
@@ -331,7 +331,7 @@
       "id": "storage-sandisk-e61-01",
       "title": "闪迪 E61 三防移动固态硬盘",
       "description": "IP65 三防 · 高速便携",
-      "category": "存储",
+      "category": "硬盘",
       "image_url": "https://img.alicdn.com/bao/uploaded/i3/2340934754/O1CN01jDiId27gyjK1chua_!!4611686018427384930-0-item_pic.jpg",
       "price_text": "预估到手 ¥829，以平台页面为准",
       "merchant": "taobao",
@@ -344,7 +344,7 @@
       "id": "storage-wd-portable-01",
       "title": "西部数据 加密移动硬盘",
       "description": "智能备份 · 轻薄便携",
-      "category": "存储",
+      "category": "硬盘",
       "image_url": "https://img.alicdn.com/bao/uploaded/i3/2037117585/O1CN015FqlXA3RzkI1chua_!!4611686018427384465-0-item_pic.jpg",
       "price_text": "预估到手 ¥779，以平台页面为准",
       "merchant": "taobao",
