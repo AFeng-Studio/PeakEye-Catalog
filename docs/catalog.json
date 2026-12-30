@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T01:41:41Z",
+  "updatedAt": "2026-12-30T02:17:58Z",
   "items": [
     {
       "id": "stand-ugreen-01",
@@ -159,17 +159,17 @@
       "updated_at": "2026-12-30T01:37:57Z"
     },
     {
-      "id": "pad-razer-goliathus-v3-01",
-      "title": "雷蛇重装甲虫 V3 电竞鼠标垫",
-      "description": "细密织物面 · 防滑橡胶底 · 大号",
+      "id": "pad-corsair-mm350pro-01",
+      "title": "海盗船 MM350 PRO 加长鼠标垫",
+      "description": "加长加大布面 · JOJO 石之海联名 · 防滑防水",
       "category": "鼠标垫",
-      "image_url": "https://img.alicdn.com/bao/uploaded/i3/1085315961/O1CN01uTtegW1tuBurYTfXc_!!0-item_pic.jpg",
-      "price_text": "预估到手 ¥79",
+      "image_url": "https://img.alicdn.com/bao/uploaded/i2/1752819522/O1CN01fZfIoI2KD86p3wda7_!!1752819522.jpg",
+      "price_text": "预估到手 ¥119",
       "merchant": "taobao",
-      "url": "https://uland.taobao.com/coupon/edetail?e=yZpQbG0oGkINfLV8niU3R5TgU2jJNKOfc4SfXBF8mZpmE7omWJoPvdvB0fjVsJ%2BDlTxsEtYedevUR3AWG8Mcac4LvOKDB8Ogka3fMS6v48vLkU4k%2FaBIVWnh7ESrq79hI1Cu4p7U2AWzSrlIQHXCmjyy%2BzcaoXUSXYPWu74s6hZngQxHy3wvnTc6BvkWpXvY6Cac47Sf%2FOojD9wB6abkngj5idpOs4i%2F4T1QuXPFA1gM2It5yWHIBgkeQEph%2BRckrKo%2FupbJlayuTmgRnC%2FRkkwNBUbTsArs&app_pvid=59590_33.7.155.116_69747_1798594559946&ptl=floorId:80309;app_pvid:59590_33.7.155.116_69747_1798594559946;tpp_pvid:b8a0c66e-2fb8-4d43-8cdf-139040083d0d&union_lens=lensId%3AMAPI%401798594560%4021079b74_14de_1a2c4970061_6be1%4001%40eyJmbG9vcklkIjo4MDMwOX0ie",
+      "url": "https://uland.taobao.com/coupon/edetail?e=S2Wz4j4jwJINfLV8niU3R5TgU2jJNKOfc4SfXBF8mZopE7LqA6pe5Rdq7Q9vMwO0LOQdoPuKe%2FSuz9FCszz9Lz5MdJ994G71i3hIjDWngjnLkU4k%2FaBIVWnh7ESrq79hQ9jUT%2F9a%2B59vmFnQE126mDyy%2BzcaoXUSXYPWu74s6hZngQxHy3wvnTc6BvkWpXvY6Cac47Sf%2FOojD9wB6abkngj5idpOs4i%2FD%2Bpsv8sDSkFEVpDZvfQoqvcXYfbwsLuRE1KOwUR87VOuTmgRnC%2FRkv865raRWOux&app_pvid=59590_33.61.87.191_1713_1798594500765&ptl=floorId:80309;app_pvid:59590_33.61.87.191_1713_1798594500765;tpp_pvid:f6c8844b-d27d-46bd-96a6-9ccc6dea6c2c&union_lens=lensId%3AMAPI%401798594500%40213d57bf_1453_1a2c49618f2_bfde%4001%40eyJmbG9vcklkIjo4MDMwOX0ie",
       "enabled": true,
       "sort": 13,
-      "updated_at": "2026-12-30T01:37:57Z"
+      "updated_at": "2026-12-30T02:17:58Z"
     },
     {
       "id": "pad-zowie-gsrse-01",
