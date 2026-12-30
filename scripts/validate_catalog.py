@@ -14,7 +14,7 @@
   - url 的 host 在 allowed_link_domains 白名单内（域名及其子域名）；
   - url 不含占位符（REPLACE_WITH / YOUR_PID / ${ / < 等）；
   - price_text 统一为「预估到手 ¥X」；updatedAt / updated_at 为带时区的 ISO-8601 时间；
-  - 每个 category 3–7 条商品（最少 3、最多 7；不设全目录总上限）；
+  - 每个 category 至少 3 条；2026-12-30 起用户取消每类上限，不设每栏/全目录总上限；
   - 递归扫描疑似密钥字段（appSecret / privateKey / accessToken / password / secret / token ...）；
   - 顶层 schemaVersion 为 1。
 
@@ -243,7 +243,7 @@ def validate_file(catalog_path: Path, schema_path: Path, allowed: list[str]) -> 
             if opt in item and not isinstance(item.get(opt), str):
                 errors.append(f"{where}.{opt}: 出现时必须是字符串")
 
-    # 每个栏目 3–7 条（全目录不设总条数上限；每栏最少3、最多7）。
+    # 每个栏目至少 3 条；2026-12-30 用户取消每类上限（全目录/每栏均无上限）。
     category_counts: dict[str, int] = {}
     for i, item in enumerate(items):
         if not isinstance(item, dict):
@@ -253,8 +253,6 @@ def validate_file(catalog_path: Path, schema_path: Path, allowed: list[str]) -> 
             continue
         category_counts[category] = category_counts.get(category, 0) + 1
     for category, count in sorted(category_counts.items()):
-        if count > 7:
-            errors.append(f"category {category!r}: 有 {count} 条商品，超过每栏目最多 7 条的上限")
         if count < 3:
             errors.append(f"category {category!r}: 只有 {count} 条商品，不足每栏目最少 3 条的要求")
 

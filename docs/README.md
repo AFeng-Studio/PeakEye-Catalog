@@ -133,7 +133,7 @@ App 侧已删除旧的 `ads/` 包（`AdRouter`、Custom Tabs、`AdMetrics`、`De
 2. 从联盟后台**逐条原样复制**推广链接 → `url`（或使用项目所有者授权的官方联盟 API 返回的 `publish_info.coupon_share_url` / `click_url`）；官方素材地址 → `image_url`；填标题/说明/分类/价格提示；
    `price_text` 统一写成「预估到手 ¥X」（2026-12-29 口径；不带“以平台页面为准”）。
 3. `sort` 小的在前；App 展示目录里全部 `enabled:true` 的商品，**不再有全目录总条数 `max_items` 截断**；
-   每个 `category` 必须 3–7 条（校验脚本硬校验，2026-12-29 口径）；`enabled:false` 只是隐藏。
+   每个 `category` 至少 3 条（无上限；2026-12-30 用户取消每类数量上限，校验脚本只检下界）；`enabled:false` 只是隐藏。
 4. 运行校验：
 
    ```powershell
