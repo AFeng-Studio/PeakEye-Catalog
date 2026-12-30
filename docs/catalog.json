@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-30T01:37:57Z",
+  "updatedAt": "2026-12-30T01:41:41Z",
   "items": [
     {
       "id": "stand-ugreen-01",
@@ -614,17 +614,17 @@
       "updated_at": "2026-12-30T01:19:44Z"
     },
     {
-      "id": "desk-netease-stand-01",
-      "title": "网易严选 智能电动升降桌",
-      "description": "双电机 · 120kg 承重 · 四档记忆",
+      "id": "desk-sihoo-d03-01",
+      "title": "西昊 D03 电动升降桌",
+      "description": "单电机两节腿 · 1.2m 桌面 · 包上门安装",
       "category": "办公桌",
-      "image_url": "https://img.alicdn.com/bao/uploaded/i1/3423372923/O1CN01wbkGmbiUrNK1chua_!!4611686018427381371-2-item_pic.png",
-      "price_text": "预估到手 ¥1299",
+      "image_url": "https://img.alicdn.com/bao/uploaded/i1/712310169/O1CN0125d4wfXoaEC1chua_!!4611686018427387289-0-item_pic.jpg",
+      "price_text": "预估到手 ¥789",
       "merchant": "taobao",
-      "url": "https://uland.taobao.com/coupon/edetail?e=yq57n9EgjvMNfLV8niU3R5TgU2jJNKOfc4SfXBF8mZq%2FksTFVAPd3DnejWWL8AmNdI5lsbxRBWsFxS5mopf8jYPJK9zjvVknzvGl1kskRJvabAJjl9LutY%2F%2BLHbR2frCkV1JCHBGSdEpeIPpVfAURzVKAA2GtG1IMmJyha%2Bpb6HyS9lEZR8GSrJ4pU04Tq9gcsyqCIOZSz0U3jyFlzv9VKuwoUBASUFWkV5J9oy%2BB%2BSow3kib7IolKkz%2BILP6HgYa%2BbbW4Ko09m5ydwAC3myF1Vusqqnhify&app_pvid=59590_11.248.153.5_1438_1798594542229&ptl=floorId:80309;app_pvid:59590_11.248.153.5_1438_1798594542229;tpp_pvid:56ace236-7d77-40ea-ab83-da86d57578ad&union_lens=lensId%3AMAPI%401798594542%400bf89905_2c5f_1a2c496baea_31f5%4001%40eyJmbG9vcklkIjo4MDMwOX0ie",
+      "url": "https://uland.taobao.com/coupon/edetail?e=eRfQf8gnU5YNfLV8niU3R5TgU2jJNKOfc4SfXBF8mZqw%2FEPPMhgPzRWDyvd8%2Bg4ctrECUYdb2uwKRmbIPgfjHZ6iTJaIb53X%2FQ0bKsGanSbabAJjl9LutY%2F%2BLHbR2frCroA9XjV8WjPd6az73HhkrTVKAA2GtG1IMmJyha%2Bpb6HyS9lEZR8GSrJ4pU04Tq9gcsyqCIOZSz0U3jyFlzv9VKuwoUBASUFW41gaDIlflVTeTy1RRxl7VzKRxnaOpe39Ui16I7XMH2muTmgRnC%2FRkkwNBUbTsArs&app_pvid=59590_33.44.107.205_206172_1798594875638&ptl=floorId:80309;app_pvid:59590_33.44.107.205_206172_1798594875638;tpp_pvid:fdbf01ff-a3b8-4a95-a9a8-be7d681d5060&union_lens=lensId%3AMAPI%401798594875%40212c6bcd_14de_1a2c49bd13d_98df%4001%40eyJmbG9vcklkIjo4MDMwOX0ie",
       "enabled": true,
       "sort": 48,
-      "updated_at": "2026-12-30T01:37:57Z"
+      "updated_at": "2026-12-30T01:41:41Z"
     },
     {
       "id": "desk-loctek-blackwarrior-01",
